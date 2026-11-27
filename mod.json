@@ -1,0 +1,17 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "jvinceoffical.geometry-dash-pro-edition",
+	"name": "Geometry Dash Pro Edition",
+	"version": "v1.0.0",
+	"developer": "JVinceOffical",
+	"description": "Geometry Dash Pro Edition (GDPE) is a Pro-packed mod that activites Pro features for Geometry Dash! Geometry Dash Ultra (GDU) will be made soon!",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
